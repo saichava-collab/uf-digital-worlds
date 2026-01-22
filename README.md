@@ -16,9 +16,6 @@ npm run dev
 
 ### Folder Structure
 ```
-
-uf-digital-worlds/
-
 uf-digital-worlds-edu-ui/
 
   src/
