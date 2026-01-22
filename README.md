@@ -1,4 +1,6 @@
+
 # UF Digital Worlds GPT
+
 
 ## Quick Start
 
@@ -14,7 +16,11 @@ npm run dev
 
 ### Folder Structure
 ```
+
 uf-digital-worlds/
+
+uf-digital-worlds-edu-ui/
+
   src/
     api.ts           # API client
     App.tsx          # Main App

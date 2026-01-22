@@ -11,7 +11,7 @@
   "preview": "vite preview"
 }
 {
-  "name": "chatgpt-edu-ui",
+  "name": "uf-digital-worlds-edu-ui",
   "private": true,
   "version": "1.0.0",
   "type": "module",
